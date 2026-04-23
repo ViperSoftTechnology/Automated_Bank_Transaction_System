@@ -1,0 +1,23 @@
+Line 861: Class MSComctlLib.Toolbar of control Toolbar1 was not a loaded control class.
+Line 962: Class MSComctlLib.ImageList of control i32x32 was not a loaded control class.
+Line 1104: Class MSComctlLib.StatusBar of control StatusBar1 was not a loaded control class.
+Line 868: The property name _ExtentX in Toolbar1 is invalid.
+Line 869: The property name _ExtentY in Toolbar1 is invalid.
+Line 870: The property name ButtonWidth in Toolbar1 is invalid.
+Line 871: The property name ButtonHeight in Toolbar1 is invalid.
+Line 872: The property name Style in Toolbar1 is invalid.
+Line 873: The property name ImageList in Toolbar1 is invalid.
+Line 874: The property name _Version in Toolbar1 is invalid.
+Line 950: The property name Buttons in Toolbar1 is invalid.
+Line 861: Property MouseIcon in Toolbar1 could not be set.
+Line 965: The property name _ExtentX in i32x32 is invalid.
+Line 966: The property name _ExtentY in i32x32 is invalid.
+Line 968: The property name ImageWidth in i32x32 is invalid.
+Line 969: The property name ImageHeight in i32x32 is invalid.
+Line 970: The property name MaskColor in i32x32 is invalid.
+Line 971: The property name _Version in i32x32 is invalid.
+Line 1102: The property name Images in i32x32 is invalid.
+Line 1111: The property name _ExtentX in StatusBar1 is invalid.
+Line 1112: The property name _ExtentY in StatusBar1 is invalid.
+Line 1113: The property name _Version in StatusBar1 is invalid.
+Line 1152: The property name Panels in StatusBar1 is invalid.
